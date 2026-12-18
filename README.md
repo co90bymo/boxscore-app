@@ -4,7 +4,7 @@ A Python-based application developed to support my basketball team with the typi
 
 ## Overview
 
-The Boxscore App was developed to address a practical need within my team and provide a working solution before the start of the season.
+The Boxscore App was developed to address a practical need within my basketball team and provide a working solution before the start of the season.
 
 The main objective was to deliver the required functionality within a limited timeframe, rather than develop a fully extensible software product.
 
